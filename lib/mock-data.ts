@@ -996,7 +996,7 @@ export const mockPortfolios = [
     liveUrl: "https://deeshu2002.github.io/folio",
     githubUrl: "https://github.com/deeshu2002/folio",
     techStack: ["	HTML", "CSS", "TypeScript", "Vite", "PWA"],
-    description:,
+    description: "A modern, TypeScript-powered portfolio with PWA features and a clean, responsive design.",
   },
   {
     id: 232,
@@ -1005,7 +1005,7 @@ export const mockPortfolios = [
     liveUrl: "https://brianlovin.com/",
     githubUrl: "https://github.com/brianlovin/briOS",
     techStack: ["	HTML", "CSS", "JavaScript", "Vite", "PWA"],
-    description:,
+    description: "A fast, Vite-based portfolio with PWA support and a focus on simplicity and performance.",
   },
   {
     id: 233,
@@ -1014,7 +1014,7 @@ export const mockPortfolios = [
     liveUrl: "https://pritishsamal.com/",
     githubUrl: "https://github.com/CIPHERTron/portfolio-v2",
     techStack: ["	Next.js", "TypeScript", "Emotion", "Chakra UI"],
-    description:,
+    description: "A sleek Next.js portfolio using Chakra UI and Emotion for a modern, accessible interface.",
   },
   {
     id: 234,
@@ -1023,7 +1023,7 @@ export const mockPortfolios = [
     liveUrl: "https://eternalfrustation.github.io/",
     githubUrl: "https://github.com/eternalfrustation/eternalfrustation.github.io",
     techStack: ["HTML", "CSS", "JavaScript"],
-    description:,
+    description: "A classic HTML/CSS/JS portfolio with a straightforward and effective presentation.",
   },
   {
     id: 235,
@@ -1032,7 +1032,7 @@ export const mockPortfolios = [
     liveUrl: "https://mikeliuu.com/",
     githubUrl: "https://github.com/mikeliuu/mikeliuu.com",
     techStack: ["NextJS", "TypeScript", "Tailwind CSS", "HTML", "CSS", "Vercel"],
-    description:,
+    description: "A visually appealing NextJS portfolio with Tailwind CSS and TypeScript, deployed on Vercel.",
   },
   {
     id: 236,
@@ -1041,7 +1041,7 @@ export const mockPortfolios = [
     liveUrl: "https://multikitty.onrender.com/",
     githubUrl: "https://github.com/multikitty/multikitty.github.io",
     techStack: ["HTML", "CSS", "JavaScript"],
-    description:,
+    description: "A playful and creative portfolio built with core web technologies.",
   },
   {
     id: 237,
@@ -1050,7 +1050,7 @@ export const mockPortfolios = [
     liveUrl: "https://www.goodie.work/",
     githubUrl: "https://github.com/GoodyBoy301/goodie.work",
     techStack: ["	Pug", "SCSS", "Javascript ThreeJS", "GSAP", "Vercel"],
-    description:,
+    description: "A dynamic portfolio featuring 3D visuals and smooth GSAP animations, deployed on Vercel.",
   },
   {
     id: 238,
@@ -1059,7 +1059,7 @@ export const mockPortfolios = [
     liveUrl: "https://plskz-me.vercel.app/",
     githubUrl: "https://github.com/plskz/plskz.me",
     techStack: ["	NextJS", "TypeScript", "Tailwind CSS", "DaisyUI"],
-    description:,
+    description: "A modern NextJS portfolio with Tailwind and DaisyUI for a fresh, responsive look.",
   },
   {
     id: 239,
@@ -1068,7 +1068,7 @@ export const mockPortfolios = [
     liveUrl: "https://ashutoshhathidara.com/#/",
     githubUrl: "https://github.com/ashutosh1919/masterPortfolio",
     techStack: ["HTML5", "CSS3", "React", "NextJS"],
-    description:,
+    description: "A feature-rich React/NextJS portfolio with a modern, interactive user experience.",
   },
   {
     id: 240,
@@ -1077,7 +1077,7 @@ export const mockPortfolios = [
     liveUrl: "https://opensource-portfolio.netlify.app/",
     githubUrl: "https://github.com/devsyedmohsin/portfolio-template",
     techStack: ["	HTML5", "CSS3", "JavaScript"],
-    description:,
+    description: "A clean and open-source portfolio template built with HTML5, CSS3, and JavaScript.",
   },
   {
     id: 241,
@@ -1086,7 +1086,7 @@ export const mockPortfolios = [
     liveUrl: "https://www.davidangulo.xyz/",
     githubUrl: "https://github.com/dcangulo/davidangulo.xyz",
     techStack: ["	HTML", "Jekyl", "Ruby", "Bootstrap"],
-    description:,
+    description: "A Jekyll-powered portfolio with Bootstrap styling and Ruby backend.",
   },
   {
     id: 242,
@@ -1095,7 +1095,7 @@ export const mockPortfolios = [
     liveUrl: "https://chr-ge.com/",
     githubUrl: "https://github.com/chr-ge/chr-ge.com",
     techStack: ["Next.js", "Typescript", "ChakraUI", "Vercel"],
-    description:,
+    description: "A modern Next.js portfolio with ChakraUI and TypeScript, hosted on Vercel.",
   },
   {
     id: 243,
@@ -1104,7 +1104,7 @@ export const mockPortfolios = [
     liveUrl: "https://julien-theme.dev/",
     githubUrl: "https://github.com/ZIRTR0X/PersonalWebsite",
     techStack: ["	Angular", "TailwindCSS", "ThreeJs"],
-    description:,
+    description: "An Angular portfolio with TailwindCSS and interactive ThreeJs elements.",
   },
   {
     id: 244,
@@ -1113,7 +1113,7 @@ export const mockPortfolios = [
     liveUrl: "https://www.shubhporwal.me/",
     githubUrl: "https://github.com/shubh73/devfolio",
     techStack: ["NextJS", "ReactJS", "Tailwind CSS", "GSAP"],
-    description:,
+    description: "A visually engaging NextJS portfolio with GSAP animations and Tailwind styling.",
   },
   {
     id: 245,
@@ -1122,7 +1122,7 @@ export const mockPortfolios = [
     liveUrl: "https://rossmoody.com/",
     githubUrl: "https://github.com/rossmoody/rossmoody.com",
     techStack: ["	Next.js", "Chakra UI", "TypeScript", "MDX", "Netlify"],
-    description:,
+    description: "A content-driven Next.js portfolio using Chakra UI and MDX, deployed on Netlify.",
   },
   {
     id: 246,
@@ -1131,7 +1131,7 @@ export const mockPortfolios = [
     liveUrl: "https://remybeumier.be/",
     githubUrl: "https://github.com/beumsk/beumsk.github.io",
     techStack: ["Next.js", "Sass", "MDX", "AOS"],
-    description:,
+    description: "A stylish Next.js portfolio with Sass styling and animated MDX content.",
   },
   {
     id: 247,
@@ -1140,7 +1140,7 @@ export const mockPortfolios = [
     liveUrl: "https://www.anirbandas.in/",
     githubUrl: "https://github.com/anirban12d/portfolio-2023",
     techStack: ["	Qwik", "React", "Tailwind CSS"],
-    description:,
+    description: "A fast, Qwik-powered portfolio with React and Tailwind CSS for a modern look.",
   },
   {
     id: 248,
@@ -1149,7 +1149,7 @@ export const mockPortfolios = [
     liveUrl: "https://www.rafaelsantana.dev/",
     githubUrl: "https://github.com/rafalmeida73/portfolio",
     techStack: ["Next.js", "Material UI", "TypeScript"],
-    description:,
+    description: "A professional Next.js portfolio with Material UI and TypeScript integration.",
   },
   {
     id: 249,
@@ -1158,7 +1158,7 @@ export const mockPortfolios = [
     liveUrl: "https://apoorv.onrender.com/",
     githubUrl: "https://github.com/apoorvmaurya/portfolio",
     techStack: ["HTML", "CSS", "JavaScript,"],
-    description:,
+    description: "A simple and effective portfolio built with HTML, CSS, and JavaScript.",
   },
   {
     id: 250,
@@ -1167,7 +1167,7 @@ export const mockPortfolios = [
     liveUrl: "https://sumonta056.github.io/",
     githubUrl: "https://github.com/Sumonta056/sumonta056.github.io",
     techStack: ["	HTML5", "CSS3", "JavaScript"],
-    description:,
+    description: "A classic HTML5/CSS3 portfolio with a clean, user-friendly interface.",
   },
   {
     id: 251,
@@ -1176,7 +1176,7 @@ export const mockPortfolios = [
     liveUrl: "https://portfolio.dctech.dev/",
     githubUrl: "	None",
     techStack: ["	Flutter"],
-    description:,
+    description: "A cross-platform portfolio built with Flutter for a smooth, app-like experience.",
   },
   {
     id: 252,
@@ -1185,7 +1185,7 @@ export const mockPortfolios = [
     liveUrl: "https://shaanalam.vercel.app/",
     githubUrl: "https://github.com/shaan-alam/shaanalam",
     techStack: ["	NextJS", "Tailwind", "TypeScript & Hygraph"],
-    description:,
+    description: "A modern NextJS portfolio leveraging Hygraph CMS and Tailwind for dynamic content.",
   },
   {
     id: 253,
@@ -1194,7 +1194,7 @@ export const mockPortfolios = [
     liveUrl: "https://gkoberger.com/",
     githubUrl: "None",
     techStack: ["VueJS", "GSAP", "NodeJS", "Express"],
-    description:,
+    description: "A VueJS portfolio with GSAP animations and a Node/Express backend.",
   },
   {
     id: 254,
@@ -1203,15 +1203,16 @@ export const mockPortfolios = [
     liveUrl: "https://aboutmonica.com/",
     githubUrl: "None",
     techStack: ["Gatsby", "Emotion", "Netlify"],
-    description:,
-  },{
+    description: "A Gatsby portfolio styled with Emotion and deployed on Netlify.",
+  },
+  {
     id: 255,
     author: "Ismoilbek Ilxomov",
     screenshot: "D:\danu1411\portfolio-ideas\public\id255.png",
     liveUrl: "https://ismail.uz/",
     githubUrl: "None",
     techStack: ["NextJS', "TailwindCSS", "Netlify"],
-    description:,
+    description: "A NextJS portfolio with TailwindCSS, hosted on Netlify for fast performance.",
   },
   {
     id: 256,
@@ -1220,7 +1221,7 @@ export const mockPortfolios = [
     liveUrl: "https://www.pariola.dev/",
     githubUrl: "https://github.com/Pariola-droid/pariola-v2.2.0",
     techStack: ["NextJS", "Typescript", "SASS", "Motion One"],
-    description:,
+    description: "A stylish NextJS portfolio with SASS styling and Motion One animations.",
   },
   {
     id: 257,
@@ -1229,7 +1230,7 @@ export const mockPortfolios = [
     liveUrl: "https://the-shivam-gupta.github.io/",
     githubUrl: "https://github.com/the-shivam-gupta/the-shivam-gupta.github.io",
     techStack: ["HTML", "CSS", "JS"],
-    description:,
+    description: "A straightforward and effective portfolio using HTML, CSS, and JavaScript.",
   },
   {
     id: 258,
@@ -1238,7 +1239,7 @@ export const mockPortfolios = [
     liveUrl: "https://mateusf.com/",
     githubUrl: "https://github.com/mateusfg7/mateusf.com",
     techStack: ["	Next.js", "Typescript", "Tailwindcss", "Giscus", "Contentlayer & MDX"],
-    description:,
+    description: "A content-rich Next.js portfolio with MDX and Giscus integration for interactivity.",
   },
   {
     id: 259,
@@ -1247,7 +1248,7 @@ export const mockPortfolios = [
     liveUrl: "https://anubhavsigdel.vercel.app/",
     githubUrl: "https://github.com/asigdel29/portfolio",
     techStack: ["HTML", "CSS", "JS"],
-    description:,
+    description: "A clean and responsive portfolio built with core web technologies.",
   },
   {
     id: 260,
@@ -1256,7 +1257,7 @@ export const mockPortfolios = [
     liveUrl: "https://krish-depani.vercel.app/",
     githubUrl: "https://github.com/Krish-Depani/Portfolio-Website",
     techStack: ["HTML & CSS"],
-    description:,
+    description: "A minimalist portfolio built with just HTML and CSS for simplicity.",
   },
   {
     id: 261,
@@ -1265,7 +1266,7 @@ export const mockPortfolios = [
     liveUrl: "https://bonabrian.com/",
     githubUrl: "https://github.com/bonabrian/bonabrian.com",
     techStack: ["Typescript", "NextJs", "TailwindCSS", "Prisma", "Contentlayer"],
-    description:,
+    description: "A modern NextJs portfolio with Contentlayer and Prisma for dynamic content.",
   },
   {
     id: 262,
@@ -1274,7 +1275,7 @@ export const mockPortfolios = [
     liveUrl: "https://itssofi.dev/",
     githubUrl: "https://github.com/SofiDevO/sofidev-portfolio-astro",
     techStack: ["	Astro", "CSS", "Javascript", "React"],
-    description:,
+    description: "A fast Astro portfolio with React components and modern styling.",
   },
   {
     id: 263,
@@ -1283,7 +1284,7 @@ export const mockPortfolios = [
     liveUrl: "https://codewithsadee.github.io/vcard-personal-portfolio/",
     githubUrl: "https://github.com/codewithsadee/vcard-personal-portfolio",
     techStack: ["HTML", "CSS", "JavaScript"],
-    description:,
+    description: "A vCard-style portfolio with a clean, professional layout.",
   },
   {
     id: 264,
@@ -1292,7 +1293,7 @@ export const mockPortfolios = [
     liveUrl: "https://nsikandavid.dev/",
     githubUrl: "None",
     techStack: ["ReactJS", "CSS"],
-    description:,
+    description: "A ReactJS portfolio with custom CSS for a unique personal touch.",
   },
   {
     id: 265,
@@ -1301,7 +1302,7 @@ export const mockPortfolios = [
     liveUrl: "https://preview.cruip.com/devspace/",
     githubUrl: "None",
     techStack: ["	Alpine.JS", "Tailwind CSS", "Chartjs"],
-    description:,
+    description: "A TailwindCSS portfolio template with Alpine.js interactivity and Chartjs visualizations.",
   },
   {
     id: 266,
@@ -1310,7 +1311,7 @@ export const mockPortfolios = [
     liveUrl: "https://slyro.vercel.app/",
     githubUrl: "https://github.com/khandelwaldev/dev",
     techStack: ["Next.JS", "Tailwind CSS", "MDX"],
-    description:,
+    description: "A Next.JS portfolio with MDX content and Tailwind CSS styling.",
   },
   {
     id: 267,
@@ -1319,7 +1320,7 @@ export const mockPortfolios = [
     liveUrl: "https://skifli.github.io/",
     githubUrl: "https://github.com/skifli/skifli.github.io",
     techStack: ["HTML", "CSS", "JavaScript"],
-    description:,
+    description: "A simple and effective portfolio using HTML, CSS, and JavaScript.",
   },
   {
     id: 268,
@@ -1328,7 +1329,7 @@ export const mockPortfolios = [
     liveUrl: "https://evadecker.com/",
     githubUrl: "https://github.com/evadecker/evadecker.com",
     techStack: ["Astro", "React", "TypeScript", "Framer Motion"],
-    description:,
+    description: "A modern Astro portfolio with React and smooth Framer Motion animations.",
   },
   {
     id: 269,
@@ -1337,7 +1338,7 @@ export const mockPortfolios = [
     liveUrl: "https://guglielmocerri.github.io/",
     githubUrl: "https://github.com/GuglielmoCerri/GuglielmoCerri.github.io",
     techStack: ["HTML", "CSS", "JavaScript", "reCAPTCHA"],
-    description:,
+    description: "A secure and interactive portfolio with reCAPTCHA integration.",
   },
   {
     id: 270,
@@ -1346,7 +1347,7 @@ export const mockPortfolios = [
     liveUrl: "https://wiscaksono.com/",
     githubUrl: "https://github.com/wiscaksono/wiscaksono-site",
     techStack: ["Nextjs", "Tailwind CSS", "MDX", "Next Auth"],
-    description:,
+    description: "A Nextjs portfolio with MDX content and authentication via Next Auth.",
   },
   {
     id: 271,
@@ -1355,7 +1356,7 @@ export const mockPortfolios = [
     liveUrl: "https://emmanuelalabi.vercel.app/",
     githubUrl: "None",
     techStack: ["	HTML", "TailwindCSS"],
-    description:,
+    description: "A minimalist portfolio using HTML and TailwindCSS for a clean look.",
   },
   {
     id: 272,
@@ -1364,7 +1365,7 @@ export const mockPortfolios = [
     liveUrl: "https://zaher.design/",
     githubUrl: "None",
     techStack: ["React", "TypeScript", "NextJS", "TailwindCSS"],
-    description:,
+    description: "A modern React/NextJS portfolio with TailwindCSS and TypeScript.",
   },
   {
     id: 273,
@@ -1373,7 +1374,7 @@ export const mockPortfolios = [
     liveUrl: "https://shivaniyadav.online/",
     githubUrl: "https://github.com/ShivaniYadav07/Portfolio",
     techStack: ["React", "TypeScript", "ParticleJS", "Hostinger", "SCSS"],
-    description:,
+    description: "A creative React portfolio with ParticleJS effects and SCSS styling.",
   },
   {
     id: 274,
@@ -1382,7 +1383,7 @@ export const mockPortfolios = [
     liveUrl: "https://matthiaskretschmann.com/",
     githubUrl: "https://github.com/kremalicious/portfolio",
     techStack: ["NextJS", "TypeScript", "CSS Modules", "Vercel"],
-    description:,
+    description: "A NextJS portfolio with TypeScript and modular CSS, deployed on Vercel.",
   },
   {
     id: 275,
@@ -1391,7 +1392,7 @@ export const mockPortfolios = [
     liveUrl: "https://levinhkhang.org/",
     githubUrl: "https://github.com/levinhkhangzz/personal-website",
     techStack: ["NextJS", "TailwindCSS", "React"],
-    description:,
+    description: "A clean NextJS portfolio with TailwindCSS and React for a modern feel.",
   },
   {
     id: 276,
@@ -1400,7 +1401,7 @@ export const mockPortfolios = [
     liveUrl: "https://www.aliimam.in/",
     githubUrl: "https://github.com/aliimam-in/aliimam",
     techStack: ["NextJS", "TailwindCSS", "React", "Lenis"],
-    description:,
+    description: "A smooth-scrolling NextJS portfolio with TailwindCSS and Lenis.",
   },
   {
     id: 277,
@@ -1409,7 +1410,7 @@ export const mockPortfolios = [
     liveUrl: "https://tammura.com/",
     githubUrl: "None",
     techStack: ["	NextJS", "TailwindCSS", "Vercel", "Cloudflare"],
-    description:,
+    description: "A robust NextJS portfolio deployed on Vercel and Cloudflare for speed.",
   },
   {
     id: 278,
@@ -1418,7 +1419,7 @@ export const mockPortfolios = [
     liveUrl: "https://alpaycelik.dev/",
     githubUrl: "https://github.com/AlpayC/portfolio_site",
     techStack: ["NextJS", "TailwindCSS", "Typescript", "Framer Motion", "Swiper", "Vercel", "NodeMailer"],
-    description:,
+    description: "A feature-rich NextJS portfolio with Framer Motion and Swiper for interactivity.",
   },
   {
     id: 279,
@@ -1427,7 +1428,7 @@ export const mockPortfolios = [
     liveUrl: "https://poysa213.me/",
     githubUrl: "https://github.com/poysa213/portfolio",
     techStack: ["Typescript", "NextJS", "TailwindCSS", "Framer Motion"],
-    description:,
+    description: "A modern NextJS portfolio with Framer Motion animations and TailwindCSS.",
   },
   {
     id: 280,
@@ -1436,7 +1437,7 @@ export const mockPortfolios = [
     liveUrl: "https://jaber.dev/",
     githubUrl: "https://github.com/Jaber-Saed/3d-protfoluo",
     techStack: ["	React JS", "Tailwind CSS", "Three JS"],
-    description:,
+    description: "A 3D portfolio experience using React, Tailwind CSS, and Three JS.",
   },
   {
     id: 281,
@@ -1445,7 +1446,7 @@ export const mockPortfolios = [
     liveUrl: "https://portfolio.zxh.me/",
     githubUrl: "https://github.com/Renovamen/playground-macos",
     techStack: ["	React JS", "Zustand", "UnoCSS", "Typescript", "Vite"],
-    description:,
+    description: "A React portfolio with macOS-inspired UI and state managed by Zustand.",
   },
   {
     id: 282,
@@ -1454,7 +1455,7 @@ export const mockPortfolios = [
     liveUrl: "https://age-of-23.vercel.app/",
     githubUrl: "https://github.com/mahhung12/AgeOf23",
     techStack: ["Nextjs", "MDX", "Tailwind CSS", "TypeScript", "JavaScript"],
-    description:,
+    description: "A content-driven Nextjs portfolio with MDX and Tailwind CSS.",
   },
   {
     id: 283,
@@ -1463,7 +1464,7 @@ export const mockPortfolios = [
     liveUrl: "https://cubeyond.net/",
     githubUrl: "https://github.com/CuB3y0nd/cubeyond.net",
     techStack: ["	Nextjs", "MDX", "Tailwind CSS", "TypeScript"],
-    description:,
+    description: "A modern Nextjs portfolio with MDX content and Tailwind styling.",
   },
   {
     id: 284,
@@ -1472,7 +1473,7 @@ export const mockPortfolios = [
     liveUrl: "https://alshaer.vercel.app/",
     githubUrl: "https://github.com/balshaer/alshaer",
     techStack: ["React JS", "Typescript", "Shadcn ui" , "Tailwind CSS"],
-    description:,
+    description: "A stylish React portfolio using Shadcn UI and Tailwind CSS.",
   },
   {
     id: 285,
@@ -1481,7 +1482,7 @@ export const mockPortfolios = [
     liveUrl: "https://sameerasw.com/",
     githubUrl: "https://github.com/sameerasw/sameerasw.com",
     techStack: ["HTML", "CSS", "Javascript", "Netlify"],
-    description:,
+    description: "A Netlify-hosted portfolio with a clean, responsive design.",
   },
   {
     id: 286,
@@ -1490,7 +1491,7 @@ export const mockPortfolios = [
     liveUrl: "https://moonbamiofficial.vercel.app/",
     githubUrl: "https://github.com/MoonbamiOfficial/dev-portfolio",
     techStack: ["	Next.js", "Node.js", "React", "Tailwind CSS", "MongoDB", "Vercel"],
-    description:,
+    description: "A full-stack Next.js portfolio with MongoDB backend and Vercel deployment.",
   },
   {
     id: 287,
@@ -1499,7 +1500,7 @@ export const mockPortfolios = [
     liveUrl: "https://cv.asharib.xyz/",
     githubUrl: "https://github.com/AsharibAli/cv",
     techStack: ["Next.js", "React", "Typescript", "Shadcn/ui", "Tailwind CSS", "Vercel"],
-    description:,
+    description: "A modern Next.js portfolio with Shadcn UI and Tailwind CSS.",
   },
   {
     id: 288,
@@ -1508,7 +1509,7 @@ export const mockPortfolios = [
     liveUrl: "https://mahg.me/",
     githubUrl: "https://github.com/mahg0899/mahgv2",
     techStack: ["NextJS", "React", "Typescript", "TailwindCSS", "Vercel"],
-    description:,
+    description: "A sleek NextJS portfolio with TailwindCSS and TypeScript, hosted on Vercel.",
   },
   {
     id: 289,
@@ -1517,7 +1518,7 @@ export const mockPortfolios = [
     liveUrl: "https://sunidhi-singh.netlify.app/",
     githubUrl: "https://github.com/sunidhi014",
     techStack: ["	HTML", "CSS", "JavaScript"],
-    description:,
+    description: "A clean and responsive portfolio using HTML, CSS, and JavaScript.",
   },
   {
     id: 290,
@@ -1526,7 +1527,7 @@ export const mockPortfolios = [
     liveUrl: "https://dhaiyra-majmudar.netlify.app/",
     githubUrl: "https://github.com/DhairyaMajmudar/Personal-Portfolio",
     techStack: ["	React", "Tailwind" , "Material UI"],
-    description:,
+    description: "A React portfolio with Material UI and Tailwind for a modern, stylish look.",
   },
   {
     id: 291,
@@ -1535,7 +1536,7 @@ export const mockPortfolios = [
     liveUrl: "https://jay.is-savvy.dev/",
     githubUrl: "https://github.com/jbhv12/portfolio",
     techStack: ["Vue", "Gridsome", "Tailwind CSS"],
-    description:,
+    description: "A Vue/Gridsome portfolio with Tailwind CSS for a fast, modern interface.",
   },
   {
     id: 292,
@@ -1544,7 +1545,7 @@ export const mockPortfolios = [
     liveUrl: "https://bluebutterflies.github.io/professionalportfolio/",
     githubUrl: "https://github.com/BlueButterflies/professionalportfolio",
     techStack: ["Javascript", "JSON", "React JS", "Bootstrap", "Tachyons", "animate.css", "Tspracticles"],
-    description:,
+    description: "A vibrant React portfolio with Bootstrap and animated effects.",
   },
   {
     id: 293,
@@ -1553,7 +1554,7 @@ export const mockPortfolios = [
     liveUrl: "https://anshulwork.netlify.app/",
     githubUrl: "None",
     techStack: ["ReactJs", "Bootstrap", "Vanilla CSS", "Javascript"],
-    description:,
+    description: "A React portfolio with Bootstrap and custom CSS for a unique style.",
   },
   {
     id: 294,
@@ -1562,7 +1563,7 @@ export const mockPortfolios = [
     liveUrl: "https://doganmerden.vercel.app/",
     githubUrl: "None",
     techStack: ["Next.js", "TypeScript", "Tailwind CSS", "AuthJs", "next-intl", "Daisy UI", "framer-motion"],
-    description:,
+    description: "A Next.js portfolio with authentication, i18n, and animated UI components.",
   },
   {
     id: 295,
@@ -1571,7 +1572,7 @@ export const mockPortfolios = [
     liveUrl: "https://tam11a.dev/",
     githubUrl: "https://github.com/tam11a/tam11a.dev",
     techStack: ["NextJS", "TypeScript", "TailwindCSS", "Framer", "GSAP"],
-    description:,
+    description: "A NextJS portfolio with advanced animations using Framer and GSAP.",
   },
   {
     id: 296,
@@ -1580,7 +1581,7 @@ export const mockPortfolios = [
     liveUrl: "https://dipeshmurmu.com.np/",
     githubUrl: "None",
     techStack: ["	Tailwind", "Alpine", "Laravel", "Livewire"],
-    description:,
+    description: "A Laravel portfolio with Livewire interactivity and Tailwind styling.",
   },
   {
     id: 297,
@@ -1589,7 +1590,7 @@ export const mockPortfolios = [
     liveUrl: "https://akshaytalanki.netlify.app/",
     githubUrl: "https://github.com/akshaytalanki19/portfolio",
     techStack: ["	Html", "CSS", "JavaScript"],
-    description:,
+    description: "A simple and effective portfolio using HTML, CSS, and JavaScript.",
   },
   {
     id: 298,
@@ -1598,7 +1599,7 @@ export const mockPortfolios = [
     liveUrl: "https://www.pieterjanscheir.com/",
     githubUrl: "None",
     techStack: ["	React/Next.js", "Typescript", "Tailwindcss", "Vercel", "Lucide"],
-    description:,
+    description: "A modern React/Next.js portfolio with Lucide icons and Tailwind styling.",
   },
   {
     id: 299,
@@ -1607,15 +1608,106 @@ export const mockPortfolios = [
     liveUrl: "https://www.huyng.xyz/",
     githubUrl: "None",
     techStack: ["React.js", "TailwindCSS", "GSAP", "Lenis"],
-    description:,
+    description:"A visually dynamic React portfolio with GSAP animations and smooth scrolling.",
   },
-  // {
-  //   id: 300,
-  //   author: "Anshul Soni",
-  //   screenshot: "",
-  //   liveUrl: "https://www.anshulsoni.in/",
-  //   githubUrl: "https://github.com/anshulsoni2010/portfolio-website",
-  //   techStack: ["HTML", "CSS", "JavaScript", "Other Libraries"],
-  //   description:,
-  // },
+  {
+    id: 300,
+    author: "Anshul Soni",
+    screenshot: "",
+    liveUrl: "https://www.anshulsoni.in/",
+    githubUrl: "https://github.com/anshulsoni2010/portfolio-website",
+    techStack: ["HTML", "CSS", "JavaScript", "Other Libraries"],
+    description:,
+   },
+   {
+    id: 301,
+    author: "David Simoes",
+    screenshot: "",
+    liveUrl: "https://davesimoesportfolio.netlify.app/",
+    githubUrl: "https://github.com/DaveSimoes/Developer.Portfolio",
+    techStack: ["HTML, CSS, JavaScript"],
+    description:,
+   },
+   {
+    id: 302,
+    author: "Saahil Dutta",
+    screenshot: "",
+    liveUrl: "https://saahild.com/",
+    githubUrl: "https://github.com/NeonGamerBot-QK/saahild.com",
+    techStack: ["	Reactjs"],
+    description:,
+   },
+   {
+    id: 303,
+    author: "Moshood Sanusi",
+    screenshot: "",
+    liveUrl: "https://www.olawale.dev/",
+    githubUrl: "None",
+    techStack: ["	ReactJS, TailwindCSS, GSAP"],
+    description:,
+   },
+   {
+    id: 304,
+    author: "MD Affan Asghar",
+    screenshot: "",
+    liveUrl: "https://affancoder.github.io/Portfolio_Website/",
+    githubUrl: "https://github.com/affancoder/Portfolio_Website",
+    techStack: ["	HTML, CSS, JavaScript"],
+    description:,
+   },
+   {
+    id: 305,
+    author: "DEBAJYOTI GHOSH",
+    screenshot: "",
+    liveUrl: "https://convolexa-2503.web.app/",
+    githubUrl: "None",
+    techStack: ["	React JS"],
+    description:,
+   },
+   {
+    id: 306,
+    author: "Muhammad Naeem Tahir",
+    screenshot: "",
+    liveUrl: "https://muhammadnaeemtahir.github.io/",
+    githubUrl: "https://github.com/muhammadnaeemtahir/muhammadnaeemtahir.github.io",
+    techStack: ["HTML, CSS, JavaScript, Bootstrap"],
+    description:,
+   },
+   {
+    id: 307,
+    author: "Aravind Ashokan",
+    screenshot: "",
+    liveUrl: "https://aravindashokan.tech/",
+    githubUrl: "https://github.com/code-lover636/aravindashokan",
+    techStack: ["	ReactJS, CSS(SASS), Framer Motion, SwiperJS, EmailJS"],
+    description:,
+   },
+   {
+    id: 308,
+    author: "Moinak Majumdar",
+    screenshot: "",
+    liveUrl: "https://moinak05.vercel.app/",
+    githubUrl: "https://github.com/Moinak-Majumdar/portfolio",
+    techStack: ["	Next.js, TypeScript, Framer Motion, TailwindCss"],
+    description:,
+   },
+   {
+    id: 309,
+    author: "Saleh Salehizadeh",
+    screenshot: "",
+    liveUrl: "https://sirsaleh.github.io/Portfolio/",
+    githubUrl: "https://github.com/SirSaleh/Portfolio",
+    techStack: ["	Nextjs, Tailwind CSS, TypeScript"],
+    description:,
+   },
+   {
+    id: 340,
+    author: "Vijay Kumar Reddy Talakola",
+    screenshot: "",
+    liveUrl: "https://talakolavijay.vercel.app/",
+    githubUrl: "https://github.com/VijayKumarReddyTalakola/MyPortFolio",
+    techStack: ["	Reactjs, Tailwind CSS, AOS"],
+    description:,
+   },
+  
 ]
