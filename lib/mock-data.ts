@@ -1701,7 +1701,7 @@ export const mockPortfolios = [
     description: "A modern Next.js and Tailwind CSS portfolio with TypeScript support.",
   },
   {
-    id: 340,
+    id: 310,
     author: "Vijay Kumar Reddy Talakola",
     screenshot: "D:\\danu1411\portfolio-ideas\public\id310.png",
     liveUrl: "https://talakolavijay.vercel.app/",
